@@ -4,14 +4,14 @@
   <a href="https://yfyang.me/">
     HomePage
   </a> 
-  <!-- •
+  •
   <a href="http://blog.yfyang.me/">
     Blog
   </a>
   •
-  <a href="mailto:yangyf83@foxmail.com/">
+  <a href="mailto:contact@yfyang.me">
     E-mail
-  </a>  -->
+  </a> 
 </h3>
 
 <p align="center">
